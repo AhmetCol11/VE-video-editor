@@ -1,0 +1,29 @@
+node_modules/
+out/
+dist/
+models/
+audio-engine/.venv/
+__pycache__/
+tests/.tmp/
+*.log
+*.tsbuildinfo
+
+# Gizli bilgi
+.env
+.env.*
+!.env.example
+
+# Kişisel içerik: projeler, altyazılar ve medya
+*.vedit
+*.srt
+*.mp3
+*.mp4
+*.mkv
+*.mov
+*.wav
+*.flac
+
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
